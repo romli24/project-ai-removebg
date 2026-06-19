@@ -1,0 +1,3 @@
+cd C:\laragon\www\project_ai\ai_python
+venv\Scripts\activate
+uvicorn main:app --port 8001

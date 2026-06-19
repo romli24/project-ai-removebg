@@ -1,0 +1,16 @@
+# Laravel
+abyakta_digital/vendor/
+abyakta_digital/node_modules/
+abyakta_digital/.env
+
+# Python
+ai_python/venv/
+ai_python/__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
